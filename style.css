@@ -1,0 +1,32 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:radial-gradient(circle at top left,#0f172a,#1e293b);color:#f8fafc;
+min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;}
+.container{width:100%;max-width:420px;background:rgba(30,41,59,0.95);
+border-radius:20px;box-shadow:0 0 25px rgba(0,0,0,0.4);padding:25px;transition:0.3s;}
+h1{text-align:center;font-size:1.9rem;color:#38bdf8;margin-bottom:25px;}
+.login-select, .login-form{text-align:center;}
+.user-btn{background:linear-gradient(135deg,#38bdf8,#0ea5e9);color:white;border:none;
+border-radius:15px;padding:15px;width:100%;margin:8px 0;font-size:1rem;cursor:pointer;
+transition:all 0.3s;}
+.user-btn:hover{transform:scale(1.05);}
+.login-form input{width:100%;padding:12px;border:none;border-radius:10px;
+background:rgba(51,65,85,0.8);color:#f8fafc;margin-bottom:10px;text-align:center;}
+.login-form button{background:linear-gradient(135deg,#38bdf8,#0ea5e9);
+color:white;border:none;border-radius:12px;padding:12px;width:100%;
+font-weight:bold;cursor:pointer;transition:0.3s;}
+.login-form button:hover{transform:scale(1.03);}
+.back-btn{margin-top:10px;background:rgba(56,189,248,0.1);color:#38bdf8;border:1px solid #38bdf8;}
+#mainPage{display:none;}
+input,textarea,button{width:100%;padding:12px;border:none;border-radius:12px;font-size:1rem;outline:none;}
+input,textarea{background:rgba(51,65,85,0.8);color:#f8fafc;margin-bottom:10px;}
+button{background:linear-gradient(135deg,#38bdf8,#0ea5e9);color:white;font-weight:bold;
+cursor:pointer;transition:0.3s;margin-top:5px;}
+button:hover{transform:scale(1.03);}
+.clear-btn{background:linear-gradient(135deg,#ef4444,#dc2626);}
+.transactions{background:rgba(15,23,42,0.6);border-radius:12px;padding:15px;
+max-height:300px;overflow-y:auto;margin-top:10px;}
+.transaction{background:rgba(51,65,85,0.6);border-radius:10px;padding:10px;margin-bottom:8px;}
+.transaction strong{color:#38bdf8;}
+.total{text-align:center;margin-top:15px;font-size:1.2rem;font-weight:bold;color:#22d3ee;}
+.logout-btn{margin-top:15px;background:rgba(56,189,248,0.1);border:1px solid #38bdf8;color:#38bdf8;}
+@media(max-width:480px){.container{padding:20px;max-width:95%;} h1{font-size:1.6rem;}}
